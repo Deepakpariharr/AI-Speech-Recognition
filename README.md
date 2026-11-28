@@ -149,5 +149,5 @@ REACT_APP_BACKEND_URL=http://localhost:5000/api
 - OpenAI prompt design ensures consistent extraction of fields.
 
 ## Conclusion
-This project implements all requirements from the Voice-Enabled Task Tracker assignment. It demonstrates complete integration of speech recognition, AI-based parsing, task management UI, drag-and-drop functionality, and backend services.
+This project demonstrates complete integration of speech recognition, AI-based parsing, task management UI, drag-and-drop functionality, and backend services.
 
